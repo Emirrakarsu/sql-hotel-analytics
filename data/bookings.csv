@@ -1,0 +1,106 @@
+booking_id,guest_id,room_id,check_in_date,check_out_date,channel,status,nightly_rate
+1,1,1,2025-01-11,2025-01-12,Phone,Completed,128.8
+2,1,6,2025-02-22,2025-02-26,Phone,Completed,311.65
+3,1,11,2025-12-05,2025-12-11,StayHub,Completed,200.1
+4,1,5,2025-04-16,2025-04-20,Phone,Completed,188.1
+5,1,3,2025-11-04,2025-11-10,StayHub,Completed,165.3
+6,2,9,2025-07-24,2025-07-27,Direct Website,Completed,242.5
+7,2,5,2025-12-07,2025-12-09,StayHub,Completed,227.7
+8,2,4,2025-08-14,2025-08-16,TravelNest,Completed,157.5
+9,2,10,2025-01-08,2025-01-09,StayHub,Completed,141.45
+10,2,16,2025-02-18,2025-02-19,Direct Website,Completed,184.0
+11,2,14,2025-09-18,2025-09-19,Direct Website,Completed,168.15
+12,3,9,2025-03-02,2025-03-04,StayHub,Completed,184.3
+13,3,1,2025-07-13,2025-07-16,StayHub,Completed,140.0
+14,3,6,2025-08-14,2025-08-20,StayHub,Completed,338.75
+15,3,4,2025-10-07,2025-10-10,Phone,Completed,119.7
+16,3,1,2025-04-19,2025-04-25,Direct Website,Completed,106.4
+17,31,15,2025-06-02,2025-06-03,Phone,Completed,168.75
+18,5,1,2025-09-03,2025-09-05,Phone,Completed,106.4
+19,3,9,2025-02-19,2025-02-21,StayHub,Completed,223.1
+20,21,14,2025-10-19,2025-10-24,Phone,Completed,168.15
+21,17,14,2025-12-11,2025-12-13,TravelNest,Completed,203.55
+22,1,10,2025-06-25,2025-06-26,Direct Website,Completed,153.75
+23,17,3,2025-09-07,2025-09-12,TravelNest,Completed,165.3
+24,11,3,2025-04-12,2025-04-15,TravelNest,Completed,165.3
+25,20,13,2025-11-17,2025-11-18,Direct Website,Completed,121.6
+26,10,4,2025-05-04,2025-05-05,Phone,Completed,119.7
+27,17,15,2025-06-07,2025-06-13,TravelNest,Completed,168.75
+28,18,1,2025-02-21,2025-02-25,TravelNest,Cancelled,128.8
+29,11,16,2025-03-21,2025-03-24,StayHub,Completed,152.0
+30,10,11,2025-01-04,2025-01-05,TravelNest,Completed,200.1
+31,9,13,2025-09-05,2025-09-09,TravelNest,Cancelled,121.6
+32,16,16,2025-01-12,2025-01-14,TravelNest,Completed,184.0
+33,10,16,2025-09-14,2025-09-19,Phone,Completed,152.0
+34,12,4,2025-03-14,2025-03-15,TravelNest,Completed,119.7
+35,16,16,2025-07-26,2025-08-01,Direct Website,Completed,200.0
+36,13,9,2025-01-16,2025-01-18,StayHub,Completed,223.1
+37,15,8,2025-05-26,2025-05-28,Phone,Cancelled,110.2
+38,18,9,2025-06-09,2025-06-10,StayHub,Completed,242.5
+39,8,14,2025-09-11,2025-09-12,TravelNest,Completed,168.15
+40,21,3,2025-10-14,2025-10-17,Direct Website,Completed,165.3
+41,3,9,2025-10-07,2025-10-10,Direct Website,Completed,184.3
+42,13,11,2025-09-22,2025-09-28,Direct Website,Completed,165.3
+43,8,14,2025-06-20,2025-06-23,TravelNest,Completed,221.25
+44,21,11,2025-05-22,2025-05-26,TravelNest,Completed,165.3
+45,25,11,2025-03-07,2025-03-11,Phone,Completed,165.3
+46,1,13,2025-10-10,2025-10-14,Phone,Completed,121.6
+47,21,9,2025-10-20,2025-10-26,StayHub,Completed,184.3
+48,11,14,2025-04-17,2025-04-21,TravelNest,Completed,168.15
+49,22,11,2025-11-21,2025-11-26,Phone,Cancelled,165.3
+50,10,14,2025-05-08,2025-05-10,Phone,Cancelled,168.15
+51,30,10,2025-10-25,2025-10-26,Phone,Completed,116.85
+52,26,15,2025-12-13,2025-12-17,Direct Website,Completed,155.25
+53,12,16,2025-02-14,2025-02-16,StayHub,Completed,184.0
+54,30,1,2025-09-08,2025-09-09,StayHub,Completed,106.4
+55,28,8,2025-08-20,2025-08-26,StayHub,Completed,145.0
+56,17,4,2025-12-16,2025-12-20,TravelNest,Completed,144.9
+57,19,5,2025-05-15,2025-05-16,TravelNest,Completed,188.1
+58,10,8,2025-09-03,2025-09-05,Phone,Completed,110.2
+59,27,15,2025-04-03,2025-04-07,StayHub,Completed,128.25
+60,25,9,2025-01-07,2025-01-11,Direct Website,Completed,223.1
+61,1,16,2025-10-13,2025-10-17,TravelNest,Completed,152.0
+62,15,16,2025-07-14,2025-07-19,TravelNest,Completed,200.0
+63,22,9,2025-08-01,2025-08-05,StayHub,Completed,242.5
+64,2,15,2025-03-15,2025-03-17,Direct Website,Completed,128.25
+65,30,3,2025-11-14,2025-11-16,TravelNest,Completed,165.3
+66,18,8,2025-06-25,2025-06-29,StayHub,Completed,145.0
+67,4,6,2025-02-16,2025-02-17,TravelNest,Completed,311.65
+68,3,5,2025-11-03,2025-11-09,Phone,Completed,188.1
+69,16,5,2025-01-20,2025-01-22,Direct Website,Completed,227.7
+70,17,13,2025-04-15,2025-04-21,Phone,Completed,121.6
+71,8,13,2025-10-24,2025-10-30,Phone,Completed,121.6
+72,20,6,2025-02-19,2025-02-20,StayHub,Completed,311.65
+73,16,9,2025-12-07,2025-12-08,TravelNest,Cancelled,223.1
+74,3,14,2025-10-26,2025-10-27,StayHub,Completed,168.15
+75,22,14,2025-06-03,2025-06-08,StayHub,Cancelled,221.25
+76,30,10,2025-02-14,2025-02-17,StayHub,Completed,141.45
+77,31,6,2025-10-26,2025-10-31,TravelNest,Completed,257.45
+78,29,8,2025-04-03,2025-04-06,StayHub,Completed,110.2
+79,12,8,2025-01-16,2025-01-19,TravelNest,Completed,133.4
+80,18,16,2025-05-11,2025-05-14,Phone,Completed,152.0
+81,32,3,2025-04-24,2025-04-28,Phone,Completed,165.3
+82,32,15,2025-08-21,2025-08-27,Direct Website,Completed,168.75
+83,16,3,2025-05-08,2025-05-12,TravelNest,Completed,165.3
+84,28,10,2025-09-17,2025-09-20,TravelNest,Completed,116.85
+85,20,8,2025-12-15,2025-12-18,Direct Website,Completed,133.4
+86,12,15,2025-04-11,2025-04-12,StayHub,Completed,128.25
+87,19,6,2025-12-19,2025-12-24,Phone,Completed,311.65
+88,20,6,2025-04-12,2025-04-14,Phone,Cancelled,257.45
+89,19,6,2025-01-02,2025-01-07,Phone,Completed,311.65
+90,19,14,2025-08-04,2025-08-05,StayHub,Completed,221.25
+91,31,8,2025-03-02,2025-03-05,Direct Website,Cancelled,110.2
+92,10,14,2025-11-02,2025-11-04,TravelNest,Completed,168.15
+93,27,3,2025-04-04,2025-04-09,Phone,Completed,165.3
+94,20,10,2025-05-19,2025-05-23,Direct Website,Completed,116.85
+95,14,13,2025-12-04,2025-12-06,Direct Website,Completed,147.2
+96,5,4,2025-04-06,2025-04-11,StayHub,Completed,119.7
+97,19,10,2025-12-20,2025-12-24,TravelNest,Cancelled,141.45
+98,5,15,2025-05-23,2025-05-27,TravelNest,Completed,128.25
+99,13,16,2025-11-19,2025-11-25,Phone,Completed,152.0
+100,5,14,2025-03-09,2025-03-11,TravelNest,Cancelled,168.15
+101,29,13,2025-12-19,2025-12-22,TravelNest,Completed,147.2
+102,32,15,2025-07-09,2025-07-14,Direct Website,Completed,168.75
+103,17,9,2025-12-11,2025-12-16,Phone,Cancelled,223.1
+104,3,16,2025-11-09,2025-11-14,Phone,Completed,152.0
+105,18,10,2025-09-21,2025-09-25,StayHub,Completed,116.85

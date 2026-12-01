@@ -1,0 +1,17 @@
+room_id,room_number,hotel_id,room_type,price_per_night
+1,101,1,Standard,112
+2,102,1,Standard,116
+3,103,1,Deluxe,174
+4,104,1,Standard,126
+5,105,1,Deluxe,198
+6,106,1,Suite,271
+7,101,2,Standard,127
+8,102,2,Standard,116
+9,103,2,Deluxe,194
+10,104,2,Standard,123
+11,105,2,Deluxe,174
+12,101,3,Standard,124
+13,102,3,Standard,128
+14,103,3,Deluxe,177
+15,104,3,Standard,135
+16,105,3,Deluxe,160
